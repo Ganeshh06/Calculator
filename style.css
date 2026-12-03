@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    min-height: 100vh;
+    padding: 40px 15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+  width:330px;
+  margin:auto;
+  padding:25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px #00000050;
+  background: black;
+}
+.container h1{
+   color:white;
+   text-align: center;
+   margin-bottom:20px;
+}
+#display{
+    display: flex;
+    border-radius: 12x;
+    background: #white;
+    border:none;
+    outline:none;
+    width: 100%;
+    height: 40px;
+    margin-bottom:20px;
+    padding:25px;
+    text-align:right;
+    font-size:28px
+}
+.buttons{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:10px;
+}
+button{
+    height:58px;
+    border:none;
+    border-radius:12px;
+    transition: 0.2s;
+    cursor:pointer;
+    font-size: 20px;
+
+}
+button:hover {
+    background: #e5e5e5;
+    transform:scale(1.04)
+}
+.operator {
+    background: #51418a;
+}
+
+.clear, .delete {
+    background: #b33d62;
+}
+
+.equal {
+    background: #8b5cf6;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+/* Toggle Switch */
+
+.theme-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.switch {
+    position: relative;
+    width: 50px;
+    height: 26px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #777;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+input:checked + .slider {
+    background: #8b5cf6;
+}
+
+input:checked + .slider::before {
+    transform: translateX(24px);
+}
+
+/* Light Mode */
+
+body.light-mode {
+    background: #f1f1f8;
+}
+
+body.light-mode .calculator {
+    background: white;
+}
+
+body.light-mode h2,
+body.light-mode .theme-toggle {
+    color: #222;
+}
+
+body.light-mode #display {
+    background: #eeeeee;
+    color: #222;
+}
+
+body.light-mode button:not(.operator):not(.equal):not(.clear):not(.delete) {
+    background: #e1e1e8;
+    color: #222;
+}
